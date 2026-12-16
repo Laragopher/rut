@@ -21,6 +21,8 @@ import (
 
 // User has a mandatory RUT stored in rut_num and rut_vd.
 type User struct {
+	model.Model
+
 	ID   int64   `json:"id"`
 	Name string  `json:"name"`
 	Rut  rut.Rut `json:"rut" db:"rut,embed"`
@@ -28,12 +30,16 @@ type User struct {
 
 // Contact has a RUT in the nullable columns alt_num and alt_vd.
 type Contact struct {
+	model.Model
+
 	ID  int64       `json:"id"`
 	Alt rut.NullRut `json:"alt" db:"alt,embed"`
 }
 
 // Legacy has a key column that is not "id".
 type Legacy struct {
+	model.Model
+
 	ID  int64   `json:"id" db:"legacy_id"`
 	Rut rut.Rut `json:"rut" db:"rut,embed"`
 }

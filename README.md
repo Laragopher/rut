@@ -29,7 +29,7 @@ Your support allows me to keep this package free, up-to-date and maintainable. A
 ## Requirements
 
 * Go 1.27 or later
-* Laravel Go (`go.laravel.com`) v0.2.0
+* Laravel Go (`go.laravel.com`) v0.4.0
 
 ## Installation
 
@@ -355,6 +355,8 @@ Embed a `Rut` field with the `db:"rut,embed"` tag. The same type can be bound fr
 
 ```go
 type User struct {
+	model.Model
+
 	ID   int64   `json:"id"`
 	Name string  `json:"name"`
 	Rut  rut.Rut `json:"rut" db:"rut,embed"`
@@ -372,6 +374,8 @@ Embeds cannot be pointers, so a model with optional RUT columns embeds `rut.Null
 
 ```go
 type Contact struct {
+	model.Model
+
 	ID  int64       `json:"id"`
 	Alt rut.NullRut `json:"alt" db:"alt,embed"`
 }
