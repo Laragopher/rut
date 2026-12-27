@@ -29,7 +29,7 @@ Your support allows me to keep this package free, up-to-date and maintainable. A
 ## Requirements
 
 * Go 1.27 or later
-* Laravel Go (`go.laravel.com`) v0.4.0
+* Laravel Go (`go.laravel.com`) v0.7.0
 
 ## Installation
 
